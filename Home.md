@@ -1,1 +1,3 @@
-Welcome to the priori wiki!
+Welcome to the Priori wiki!
+
+- [PriGroup Workflow](https://github.com/triture/priori/wiki/PriGroup-workflow)
